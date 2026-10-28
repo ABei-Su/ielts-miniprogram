@@ -1,0 +1,8 @@
+node_modules/
+audio-source/
+project.private.config.json
+miniprogram/config.local.js
+.env*
+*.log
+coverage/
+tmp/

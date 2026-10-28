@@ -1,0 +1,6 @@
+* text=auto
+*.js text eol=lf
+*.json text eol=lf
+*.wxml text eol=lf
+*.wxss text eol=lf
+*.mp3 binary

@@ -1,0 +1,15 @@
+{
+  "name": "study",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "4.0.2",
+    "lodash.set": "file:vendor/lodash-set-compat"
+  },
+  "overrides": {
+    "axios": "0.34.0",
+    "lodash.unset": "4.18.0",
+    "lodash.set": "$lodash.set"
+  }
+}
